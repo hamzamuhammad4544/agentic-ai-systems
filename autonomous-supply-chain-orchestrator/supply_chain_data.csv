@@ -1,4 +1,4 @@
-﻿"product_id,current_stock,safety_stock,shipment_status,market_trend"
-"PROD-001,50,100,In Transit,Increasing"
-"PROD-002,150,100,At Port,Stable"
-"PROD-003,10,50,Delayed at Port,High Demand"
+﻿product_id,current_stock,safety_stock,shipment_status,market_trend
+PROD-001,50,100,In Transit,Increasing
+PROD-002,150,100,At Port,Stable
+PROD-003,10,50,Delayed at Port,High Demand
