@@ -1,0 +1,22 @@
+sentiment_task:
+  description: >
+    Review the transcript in {transcript_file}. Identify the customer's mood 
+    and summarize the main reason for their call.
+  expected_output: >
+    A summary of customer sentiment and the primary issue.
+  agent: sentiment_miner
+
+compliance_task:
+  description: >
+    Check the transcript for mandatory identity verification and legal disclosures.
+  expected_output: >
+    A boolean 'is_compliant' status and a list of any violations found.
+  agent: compliance_agent
+
+offer_task:
+  description: >
+    Based on the 'Frustrated' sentiment detected, suggest a specific discount 
+    or data top-up to prevent the customer from leaving.
+  expected_output: >
+    A personalized offer script for the agent.
+  agent: personalization_agent

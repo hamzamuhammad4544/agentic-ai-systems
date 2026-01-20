@@ -1,0 +1,25 @@
+audit_legacy_task:
+  description: >
+    Review the code in {code_file}. Identify the variables for principal, 
+    rate, and time, and extract the specific math formula used.
+  expected_output: >
+    A logic summary identifying all variables and the final interest formula.
+  agent: legacy_auditor
+
+modernize_logic_task:
+  description: >
+    Using the logic summary, write a Python function using the 'decimal' 
+    library for high precision.
+  expected_output: >
+    A structured modernized code plan including the Python code block.
+  agent: architect_agent
+
+validation_task:
+  description: >
+    Based on the modernized logic, create a validation report ensuring 
+    functional parity and identifying potential risks.
+    IMPORTANT: You must return ONLY the raw data structure. 
+    Do not include markdown backticks (```json), preamble, or any conversational text.
+  expected_output: >
+    A final validation report with a pass/fail assessment in the requested schema.
+  agent: qa_validator

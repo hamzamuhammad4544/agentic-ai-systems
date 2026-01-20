@@ -1,0 +1,9 @@
+PATIENT NAME: John Doe 
+DATE OF BIRTH: May 12, 1980
+CONTACT: 555-0199
+SYMPTOMS: 
+Patient reports chronic, throbbing headaches located behind the left eye. 
+Duration: 3 months, occurring 2-3 times per week. 
+Associated symptoms: Light sensitivity (photophobia) and occasional nausea. 
+Current Medications: Taking over-the-counter Ibuprofen with limited relief.
+Medical History: No history of head trauma or hypertension.

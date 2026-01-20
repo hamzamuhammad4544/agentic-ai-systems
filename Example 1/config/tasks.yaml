@@ -1,0 +1,22 @@
+forecast_task:
+  description: >
+    Review sales trends and the current logistics status: {logistics_status}. 
+    Predict if we need to increase safety stock.
+  expected_output: >
+    A updated demand forecast report.
+  agent: demand_forecaster
+
+inventory_check_task:
+  description: >
+    Compare the forecast against current warehouse stock.
+  expected_output: >
+    A list of products at risk of stockout.
+  agent: inventory_monitor
+
+logistics_audit_task:
+  description: >
+    Evaluate the shipping route for {inventory_file}. 
+    Determine if there is a disruption.
+  expected_output: >
+    A shipment status report. MUST include the word 'DELAYED' if a risk is found.
+  agent: logistics_coordinator

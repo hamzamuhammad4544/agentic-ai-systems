@@ -1,0 +1,23 @@
+# --- Environment / Secrets ---
+.env
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# --- OS / IDE ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- Data (Optional) ---
+# Uncomment the line below if you don't want to push your CSV to GitHub
+# supply_chain_data.csv

@@ -1,0 +1,5 @@
+[00:01] AGENT: Hello, thank you for calling Systems Telco. My name is alex. How can I help you today?
+[00:15] CUSTOMER: Finally! I've been on hold for 20 minutes. My internet is out again, and this is the third time this month!
+[00:22] AGENT: I'm very sorry to hear that. I'll check your connection.
+[00:30] CUSTOMER: I work from home. If this isn't fixed, I'm canceling my contract and moving to your competitor. I'm paying for 1GB speed but I'm getting zero!
+[00:45] AGENT: I understand. I've initiated a signal reset. It should be back up in 5 minutes.

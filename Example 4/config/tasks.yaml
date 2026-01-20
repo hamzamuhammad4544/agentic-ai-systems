@@ -1,0 +1,32 @@
+extraction_task:
+  description: >
+    Scan the {rfp_file} and create a structured list of every mandatory 
+    technical requirement and compliance standard mentioned.
+  expected_output: >
+    A comprehensive requirement traceability matrix.
+  agent: requirement_extractor
+
+research_task:
+  description: >
+    Based on the extracted requirements, identify 3 past Systems Limited 
+    projects that demonstrate similar technical expertise.
+  expected_output: >
+    A summary of 3 relevant case studies with key metrics and outcomes.
+  agent: case_study_researcher
+
+drafting_task:
+  description: >
+    Write the final technical proposal. Use the requirements to structure 
+    the solution and the case studies to provide social proof.
+  expected_output: >
+    A professional technical bid proposal in Markdown format.
+  agent: proposal_writer
+
+review_task:
+  description: >
+    Review the technical bid proposal created by the writer. Check it against 
+    the requirements matrix from the extractor. Identify any missing points 
+    or sections that are not persuasive enough.
+  expected_output: >
+    A list of critical improvements or a 'FINAL APPROVAL' statement.
+  agent: bid_reviewer

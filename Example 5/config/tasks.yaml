@@ -1,0 +1,31 @@
+intake_task:
+  description: >
+    Read the file {patient_file} and extract the patient's core symptoms, 
+    duration of illness, and any mentioned medications.
+  expected_output: >
+    A structured summary of the patient's current medical state.
+  agent: triage_agent
+
+research_task:
+  description: >
+    Using the intake summary, find 3 relevant clinical trials or research 
+    studies that match the symptoms.
+  expected_output: >
+    A list of 3 medical research matches with brief descriptions.
+  agent: literature_analyst
+
+physician_review_task:
+  description: >
+    Wait for the human physician to review the intake and research findings. 
+    Incorporate any feedback or corrections the doctor provides.
+  expected_output: >
+    A validated medical summary ready for final compliance scrubbing.
+  agent: triage_agent
+
+compliance_task:
+  description: >
+    Review the final summary. Mask or redact all sensitive PII like Names and 
+    Dates of Birth to ensure the report is safe for storage.
+  expected_output: >
+    A final, HIPAA-compliant medical report.
+  agent: compliance_auditor

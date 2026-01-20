@@ -1,0 +1,6 @@
+[00:01] AGENT: Hello, thank you for calling Systems Telco. My name is Alex. 
+[00:05] AGENT: Before we begin, for security purposes, can you please confirm your account number and your date of birth?
+[00:12] CUSTOMER: Sure, the account is ACCT-9928 and my DOB is 14th August 1985.
+[00:18] AGENT: Thank you, I have verified your identity. How can I help you today?
+[00:25] CUSTOMER: My internet has been incredibly slow for three days. I work from home and this is costing me money. I'm thinking about switching to a different provider.
+[00:35] AGENT: I completely understand your frustration. Let me check the line. I see a local fault that was just repaired; a signal reset should fix it now.

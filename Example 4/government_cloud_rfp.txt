@@ -1,0 +1,18 @@
+RFP ID: GOV-CLOUD-2026-001
+TITLE: National Citizen Data Portal Modernization
+
+1. PROJECT OVERVIEW:
+The Ministry of Technology requires a comprehensive migration of the National Citizen Portal from an on-premise legacy mainframe to a secure, scalable Hybrid Cloud environment.
+
+2. MANDATORY TECHNICAL REQUIREMENTS (MTR):
+- MTR-1: Data Residency: All citizen data must remain within national borders.
+- MTR-2: Security: Implementation of AES-256 encryption at rest and TLS 1.3 in transit.
+- MTR-3: Interoperability: The system must integrate with existing legacy COBOL databases for historical record retrieval.
+- MTR-4: Scalability: Must support 1 million concurrent users with sub-200ms latency.
+- MTR-5: Compliance: Full adherence to ISO 27001 and GDPR-equivalent local data protection laws.
+
+3. SUBMISSION REQUIREMENTS:
+Proposals must include at least three (3) case studies of similar cloud migrations performed for public sector clients within the last five years.
+
+4. TIMELINE:
+Phase 1 (Discovery) must be completed within 30 days of contract award.
